@@ -1,0 +1,32 @@
+{
+  "region_names": [
+    "Ashen March",
+    "Thornwild Reach",
+    "Vale of Crows",
+    "Mistmoor"
+  ],
+  "town_names": [
+    "Blackhollow",
+    "Ravenford",
+    "Duskmere",
+    "Stonewake"
+  ],
+  "road_names": [
+    "Old King's Road",
+    "Crowpath",
+    "Miller's Track",
+    "Ash Road"
+  ],
+  "wilderness_names": [
+    "Whisperwood",
+    "Grim Fen",
+    "Hollow Thicket",
+    "The Briarfields"
+  ],
+  "dungeon_names": [
+    "Sunken Shrine",
+    "Barrow of Teeth",
+    "The Hollow Crypt",
+    "Ruins of Velkar"
+  ]
+}

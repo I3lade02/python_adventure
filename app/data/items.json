@@ -1,0 +1,56 @@
+[
+  {
+    "item_id": "rusty_sword",
+    "name": "Rusty Sword",
+    "item_type": "weapon",
+    "description": "An old blade with a chipped edge, but still serviceable.",
+    "value": 8,
+    "power": 3,
+    "heal_amount": 0
+  },
+  {
+    "item_id": "traveler_dagger",
+    "name": "Traveler's Dagger",
+    "item_type": "weapon",
+    "description": "Light, quick, and easy to conceal.",
+    "value": 10,
+    "power": 2,
+    "heal_amount": 0
+  },
+  {
+    "item_id": "leather_armor",
+    "name": "Leather Armor",
+    "item_type": "armor",
+    "description": "Basic protection worn by scouts and wanderers.",
+    "value": 12,
+    "power": 2,
+    "heal_amount": 0
+  },
+  {
+    "item_id": "healing_potion",
+    "name": "Healing Potion",
+    "item_type": "consumable",
+    "description": "A red tonic that restores vitality.",
+    "value": 15,
+    "power": 0,
+    "heal_amount": 12
+  },
+  {
+    "item_id": "silver_ring",
+    "name": "Silver Ring",
+    "item_type": "treasure",
+    "description": "A small ring engraved with faded symbols.",
+    "value": 25,
+    "power": 0,
+    "heal_amount": 0
+  },
+  {
+    "item_id": "shrine_relic",
+    "name": "Shrine Relic",
+    "item_type": "quest",
+    "description": "A sacred relic wrapped in old linen.",
+    "value": 0,
+    "power": 0,
+    "heal_amount": 0
+  }
+]

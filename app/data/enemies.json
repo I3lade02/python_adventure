@@ -1,0 +1,42 @@
+[
+  {
+    "enemy_id": "bandit_scout",
+    "name": "Bandit Scout",
+    "description": "A lean outlaw watching the road with hungry eyes.",
+    "max_hp": 18,
+    "attack": 5,
+    "defense": 1,
+    "behavior": "aggressive",
+    "reward_gold": 8
+  },
+  {
+    "enemy_id": "forest_wolf",
+    "name": "Forest Wolf",
+    "description": "A scarred wolf circling for weakness.",
+    "max_hp": 14,
+    "attack": 4,
+    "defense": 0,
+    "behavior": "aggressive",
+    "reward_gold": 4
+  },
+  {
+    "enemy_id": "skeletal_guard",
+    "name": "Skeletal Guard",
+    "description": "A reanimated guardian bound to ancient stone.",
+    "max_hp": 20,
+    "attack": 6,
+    "defense": 2,
+    "behavior": "steady",
+    "reward_gold": 10
+  },
+  {
+    "enemy_id": "cult_acolyte",
+    "name": "Cult Acolyte",
+    "description": "A robed fanatic muttering prayers to something buried below.",
+    "max_hp": 16,
+    "attack": 5,
+    "defense": 1,
+    "behavior": "cunning",
+    "reward_gold": 9
+  }
+]
