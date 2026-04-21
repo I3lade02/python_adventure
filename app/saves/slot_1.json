@@ -1,0 +1,224 @@
+{
+  "player": {
+    "name": "Edrin",
+    "player_class": "warrior",
+    "stats": {
+      "strength": 7,
+      "agility": 4,
+      "intellect": 2,
+      "vitality": 7
+    },
+    "max_hp": 36,
+    "hp": 36,
+    "max_resource": 10,
+    "resource": 10,
+    "gold": 20,
+    "inventory": [
+      {
+        "item_id": "rusty_sword",
+        "quantity": 1
+      },
+      {
+        "item_id": "leather_armor",
+        "quantity": 1
+      },
+      {
+        "item_id": "healing_potion",
+        "quantity": 2
+      }
+    ],
+    "equipped_weapon_id": "rusty_sword",
+    "equipped_armor_id": "leather_armor",
+    "status_effects": [],
+    "reputation": {},
+    "current_location_id": "loc_1",
+    "discovered_locations": [
+      "loc_0",
+      "loc_1"
+    ],
+    "is_defending": false
+  },
+  "world": {
+    "region_name": "Mistmoor",
+    "locations": {
+      "loc_0": {
+        "location_id": "loc_0",
+        "name": "Ravenford",
+        "location_type": "town",
+        "description": "You arrive at Ravenford",
+        "danger_level": 4,
+        "neighbors": [
+          "loc_1"
+        ],
+        "faction_presence": [],
+        "discovered": true
+      },
+      "loc_1": {
+        "location_id": "loc_1",
+        "name": "Blackhollow",
+        "location_type": "town",
+        "description": "You arrive at Blackhollow",
+        "danger_level": 4,
+        "neighbors": [
+          "loc_0",
+          "loc_2",
+          "loc_5"
+        ],
+        "faction_presence": [],
+        "discovered": true
+      },
+      "loc_2": {
+        "location_id": "loc_2",
+        "name": "Miller's Track",
+        "location_type": "road",
+        "description": "You arrive at Miller's Track",
+        "danger_level": 1,
+        "neighbors": [
+          "loc_1",
+          "loc_3",
+          "loc_5"
+        ],
+        "faction_presence": [],
+        "discovered": false
+      },
+      "loc_3": {
+        "location_id": "loc_3",
+        "name": "Crowpath",
+        "location_type": "road",
+        "description": "You arrive at Crowpath",
+        "danger_level": 4,
+        "neighbors": [
+          "loc_2",
+          "loc_4",
+          "loc_5",
+          "loc_6"
+        ],
+        "faction_presence": [],
+        "discovered": false
+      },
+      "loc_4": {
+        "location_id": "loc_4",
+        "name": "The Briarfields",
+        "location_type": "wilderness",
+        "description": "You arrive at The Briarfields",
+        "danger_level": 2,
+        "neighbors": [
+          "loc_3",
+          "loc_5",
+          "loc_6"
+        ],
+        "faction_presence": [],
+        "discovered": false
+      },
+      "loc_5": {
+        "location_id": "loc_5",
+        "name": "Whisperwood",
+        "location_type": "wilderness",
+        "description": "You arrive at Whisperwood",
+        "danger_level": 4,
+        "neighbors": [
+          "loc_4",
+          "loc_6",
+          "loc_3",
+          "loc_1",
+          "loc_2"
+        ],
+        "faction_presence": [],
+        "discovered": false
+      },
+      "loc_6": {
+        "location_id": "loc_6",
+        "name": "The Hollow Crypt",
+        "location_type": "dungeon",
+        "description": "You arrive at The Hollow Crypt",
+        "danger_level": 5,
+        "neighbors": [
+          "loc_5",
+          "loc_4",
+          "loc_3"
+        ],
+        "faction_presence": [],
+        "discovered": false
+      }
+    },
+    "npcs": {},
+    "active_quests": {
+      "retrieve_relic__loc_4__silver_ring": {
+        "quest_id": "retrieve_relic__loc_4__silver_ring",
+        "title": "Bring Back the Forgotten Idol",
+        "description": "Bring Back the Forgotten Idol. Travel to The Briarfields and deal with silver ring. Complication: the relic is guarded by restless dead. Twist: someone in town wants it for private reasons",
+        "objective_type": "retrieve",
+        "target_id": "silver_ring",
+        "location_id": "loc_4",
+        "reward_gold": 33,
+        "reward_item_id": null,
+        "complication": "the relic is guarded by restless dead",
+        "twist": "someone in town wants it for private reasons",
+        "resolution_paths": [
+          "return",
+          "keep",
+          "sell"
+        ],
+        "state": "available"
+      },
+      "rescue_prisoner__loc_2__captured_villager": {
+        "quest_id": "rescue_prisoner__loc_2__captured_villager",
+        "title": "Break the Chains in the Ruins",
+        "description": "Break the Chains in the Ruins. Travel to Miller's Track and deal with captured villager. Complication: time is running out. Twist: the rescue is a trap",
+        "objective_type": "rescue",
+        "target_id": "captured_villager",
+        "location_id": "loc_2",
+        "reward_gold": 33,
+        "reward_item_id": null,
+        "complication": "time is running out",
+        "twist": "the rescue is a trap",
+        "resolution_paths": [
+          "rescue",
+          "ransom",
+          "delay"
+        ],
+        "state": "available"
+      },
+      "grave_robbers__loc_6__bandit_scout": {
+        "quest_id": "grave_robbers__loc_6__bandit_scout",
+        "title": "Drive Looters from the Tombs",
+        "description": "Drive Looters from the Tombs. Travel to The Hollow Crypt and deal with bandit scout. Complication: the tomb has already been breached. Twist: the treasure is a fake",
+        "objective_type": "defeat",
+        "target_id": "bandit_scout",
+        "location_id": "loc_6",
+        "reward_gold": 19,
+        "reward_item_id": null,
+        "complication": "the tomb has already been breached",
+        "twist": "the treasure is a fake",
+        "resolution_paths": [
+          "stop",
+          "loot",
+          "ally"
+        ],
+        "state": "available"
+      },
+      "grave_robbers__loc_4__skeletal_guard": {
+        "quest_id": "grave_robbers__loc_4__skeletal_guard",
+        "title": "Stop the Grave Robbers",
+        "description": "Stop the Grave Robbers. Travel to The Briarfields and deal with skeletal guard. Complication: the tomb has already been breached. Twist: the robbers were hired by a noble",
+        "objective_type": "defeat",
+        "target_id": "skeletal_guard",
+        "location_id": "loc_4",
+        "reward_gold": 24,
+        "reward_item_id": null,
+        "complication": "the tomb has already been breached",
+        "twist": "the robbers were hired by a noble",
+        "resolution_paths": [
+          "stop",
+          "loot",
+          "ally"
+        ],
+        "state": "available"
+      }
+    },
+    "completed_quests": {},
+    "world_flags": {},
+    "day": 1,
+    "time_of_day": "morning"
+  }
+}

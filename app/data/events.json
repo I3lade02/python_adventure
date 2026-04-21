@@ -1,0 +1,24 @@
+{
+  "town": [
+    { "type": "conversation", "weight": 5 },
+    { "type": "merchant", "weight": 3 },
+    { "type": "discovery", "weight": 2 }
+  ],
+  "road": [
+    { "type": "ambush", "weight": 4 },
+    { "type": "conversation", "weight": 2 },
+    { "type": "discovery", "weight": 2 },
+    { "type": "treasure", "weight": 1 }
+  ],
+  "wilderness": [
+    { "type": "combat", "weight": 4 },
+    { "type": "discovery", "weight": 3 },
+    { "type": "trap", "weight": 2 },
+    { "type": "treasure", "weight": 1 }
+  ],
+  "dungeon": [
+    { "type": "combat", "weight": 5 },
+    { "type": "trap", "weight": 3 },
+    { "type": "treasure", "weight": 2 }
+  ]
+}

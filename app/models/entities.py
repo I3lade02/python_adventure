@@ -53,6 +53,7 @@ class Player:
     reputation: dict[str, int] = field(default_factory=dict)
     current_location_id: str = ""
     discovered_locations: set[str] = field(default_factory=set)
+    is_defending: bool = False
 
 @dataclass(slots=True)
 class NPC:
@@ -79,6 +80,7 @@ class Enemy:
     defense: int
     behavior: str
     reward_gold: int = 0
+    is_defending: bool = False
 
 @dataclass(slots=True)
 class Location:

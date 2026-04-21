@@ -1,9 +1,18 @@
 from __future__ import annotations
 
-from app.core.test_models import run_model_test
+import sys
+
+from PySide6.QtWidgets import QApplication
+
+from app.ui.main_window import MainWindow
+
 
 def main() -> None:
-    run_model_test()
+    app = QApplication(sys.argv)
+    window = MainWindow()
+    window.show()
+    sys.exit(app.exec())
+
 
 if __name__ == "__main__":
     main()

@@ -1,0 +1,232 @@
+[
+  {
+    "template_id": "retrieve_relic",
+    "title_templates": [
+      "Retrieve the Lost Relic",
+      "Recover the Shrine Relic",
+      "Bring Back the Forgotten Idol"
+    ],
+    "objective_type": "retrieve",
+    "target_pool": ["shrine_relic", "silver_ring"],
+    "location_types": ["dungeon", "wilderness"],
+    "reward_gold_range": [18, 35],
+    "complications": [
+      "bandits are searching for it too",
+      "the place is said to be cursed",
+      "the relic is guarded by restless dead"
+    ],
+    "twists": [
+      "the item may belong to a local faction",
+      "someone in town wants it for private reasons",
+      "returning it might anger another group"
+    ],
+    "resolution_paths": ["return", "keep", "sell"]
+  },
+  {
+    "template_id": "escort_scout",
+    "title_templates": [
+      "Escort the Wounded Scout",
+      "Guide the Scout to Safety",
+      "Protect the Road-Worn Messenger"
+    ],
+    "objective_type": "escort",
+    "target_pool": ["wounded_scout"],
+    "location_types": ["road", "wilderness"],
+    "reward_gold_range": [14, 28],
+    "complications": [
+      "wolves stalk the route",
+      "the scout is hiding something",
+      "a storm is closing in"
+    ],
+    "twists": [
+      "the scout serves a rival faction",
+      "the message may be forged",
+      "the destination is not what it seems"
+    ],
+    "resolution_paths": ["escort", "abandon", "interrogate"]
+  },
+  {
+    "template_id": "missing_caravan",
+    "title_templates": [
+      "Investigate the Missing Caravan",
+      "Find the Lost Merchants",
+      "Trace the Vanished Caravan"
+    ],
+    "objective_type": "investigate",
+    "target_pool": ["bandit_scout", "forest_wolf"],
+    "location_types": ["road", "wilderness"],
+    "reward_gold_range": [16, 32],
+    "complications": [
+      "the trail has gone cold",
+      "survivors give conflicting stories",
+      "supplies were carrying something valuable"
+    ],
+    "twists": [
+      "the caravan staged its own disappearance",
+      "a local official is involved",
+      "the cargo was never what it was claimed to be"
+    ],
+    "resolution_paths": ["report", "recover", "cover_up"]
+  },
+  {
+    "template_id": "bandit_leader",
+    "title_templates": [
+      "Defeat the Bandit Leader",
+      "Break the Bandit Cell",
+      "End the Roadside Extortion"
+    ],
+    "objective_type": "defeat",
+    "target_pool": ["bandit_scout", "cult_acolyte"],
+    "location_types": ["road", "wilderness", "dungeon"],
+    "reward_gold_range": [20, 40],
+    "complications": [
+      "the leader has scouts on every road",
+      "the bandits are bribing locals",
+      "the camp is better defended than expected"
+    ],
+    "twists": [
+      "the leader claims to be protecting refugees",
+      "someone in town profits from the attacks",
+      "a captured bandit offers a deal"
+    ],
+    "resolution_paths": ["kill", "capture", "bargain"]
+  },
+  {
+    "template_id": "sealed_letter",
+    "title_templates": [
+      "Deliver the Sealed Letter",
+      "Carry the Secret Dispatch",
+      "Take the Letter to the Outpost"
+    ],
+    "objective_type": "deliver",
+    "target_pool": ["sealed_letter"],
+    "location_types": ["town", "road"],
+    "reward_gold_range": [10, 22],
+    "complications": [
+      "the route is dangerous",
+      "someone is trying to intercept the letter",
+      "the sender refuses to explain its contents"
+    ],
+    "twists": [
+      "the recipient is already dead",
+      "the letter contains a betrayal",
+      "breaking the seal could change everything"
+    ],
+    "resolution_paths": ["deliver", "open", "destroy"]
+  },
+  {
+    "template_id": "cleanse_shrine",
+    "title_templates": [
+      "Cleanse the Cursed Shrine",
+      "Lift the Blight from the Shrine",
+      "Purge the Shrine of Shadows"
+    ],
+    "objective_type": "cleanse",
+    "target_pool": ["skeletal_guard", "cult_acolyte"],
+    "location_types": ["dungeon", "wilderness"],
+    "reward_gold_range": [22, 42],
+    "complications": [
+      "the shrine drains strength from intruders",
+      "strange whispers fill the air",
+      "the ritual must be completed before nightfall"
+    ],
+    "twists": [
+      "the shrine was cursed by the people asking for help",
+      "cleansing it may awaken something deeper",
+      "the spirit inside might be reasoned with"
+    ],
+    "resolution_paths": ["purify", "seal", "leave"]
+  },
+  {
+    "template_id": "hunt_beast",
+    "title_templates": [
+      "Hunt the Beast in the Thicket",
+      "Slay the Forest Predator",
+      "Track the Killer in the Wilds"
+    ],
+    "objective_type": "hunt",
+    "target_pool": ["forest_wolf"],
+    "location_types": ["wilderness"],
+    "reward_gold_range": [12, 26],
+    "complications": [
+      "the beast moves at dusk",
+      "there may be more than one",
+      "it has learned to avoid traps"
+    ],
+    "twists": [
+      "the beast was driven out by something worse",
+      "it is protecting its den",
+      "someone wants it alive"
+    ],
+    "resolution_paths": ["kill", "trap", "spare"]
+  },
+  {
+    "template_id": "grave_robbers",
+    "title_templates": [
+      "Stop the Grave Robbers",
+      "Guard the Old Barrows",
+      "Drive Looters from the Tombs"
+    ],
+    "objective_type": "defeat",
+    "target_pool": ["bandit_scout", "skeletal_guard"],
+    "location_types": ["dungeon", "wilderness"],
+    "reward_gold_range": [15, 30],
+    "complications": [
+      "the dead do not rest quietly",
+      "the robbers know hidden passages",
+      "the tomb has already been breached"
+    ],
+    "twists": [
+      "the robbers were hired by a noble",
+      "the treasure is a fake",
+      "the barrow protects a darker secret"
+    ],
+    "resolution_paths": ["stop", "loot", "ally"]
+  },
+  {
+    "template_id": "rescue_prisoner",
+    "title_templates": [
+      "Rescue the Captive",
+      "Free the Missing Villager",
+      "Break the Chains in the Ruins"
+    ],
+    "objective_type": "rescue",
+    "target_pool": ["captured_villager"],
+    "location_types": ["dungeon", "road", "wilderness"],
+    "reward_gold_range": [18, 34],
+    "complications": [
+      "guards rotate through the camp",
+      "the prisoner is badly injured",
+      "time is running out"
+    ],
+    "twists": [
+      "the prisoner knows dangerous information",
+      "the captive refuses to leave without something",
+      "the rescue is a trap"
+    ],
+    "resolution_paths": ["rescue", "ransom", "delay"]
+  },
+  {
+    "template_id": "ancient_map",
+    "title_templates": [
+      "Follow the Ancient Map",
+      "Uncover the Hidden Cache",
+      "Seek the Buried Stash"
+    ],
+    "objective_type": "explore",
+    "target_pool": ["silver_ring", "shrine_relic"],
+    "location_types": ["road", "wilderness", "dungeon"],
+    "reward_gold_range": [14, 36],
+    "complications": [
+      "the map is incomplete",
+      "a rival treasure hunter is ahead of you",
+      "landmarks have changed with time"
+    ],
+    "twists": [
+      "the cache is bait",
+      "the treasure is bound to an oath",
+      "the true reward is information, not gold"
+    ],
+    "resolution_paths": ["claim", "share", "abandon"]
+  }
+]

@@ -67,3 +67,14 @@ class ContentLoader:
             "wilderness_names": data.get("wilderness_names", []),
             "dungeon_names": data.get("dungeon_names", []),
         }
+        
+    def load_quest_templates(self) -> list[dict[str, Any]]:
+        raw_templates = self._read_json("quest_templates.json")
+        return list(raw_templates)
+    
+    def load_narrative_templates(self) -> dict[str, Any]:
+        data = self._read_json("narrative_templates.json")
+        return dict(data)
+    
+    def load_events(self) -> dict[str, list[dict[str, int]]]:
+        return self._read_json("events.json")

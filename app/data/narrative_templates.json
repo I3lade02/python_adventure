@@ -1,0 +1,54 @@
+{
+  "location_intro": {
+    "town": [
+      "You arrive at {location_name}, where lantern light and wary eyes greet travelers from the road.",
+      "{location_name} rises ahead, a settlement of stone, timber, and quiet rumor.",
+      "The gates of {location_name} stand open, though the mood within is cautious."
+    ],
+    "road": [
+      "The path bends onto {location_name}, where every footprint feels like a warning.",
+      "{location_name} stretches ahead, worn by carts, boots, and hard seasons.",
+      "You follow the trail to {location_name}, with the wind carrying dust and distant unease."
+    ],
+    "wilderness": [
+      "You step into {location_name}, where the wild presses close and silence feels watchful.",
+      "{location_name} sprawls before you, untamed and full of hidden movement.",
+      "A chill hangs over {location_name}, and even the trees seem to listen."
+    ],
+    "dungeon": [
+      "You descend into {location_name}, where old stone remembers too much.",
+      "{location_name} yawns open before you, heavy with shadow and stale air.",
+      "The entrance to {location_name} stands like a wound in the earth."
+    ]
+  },
+  "quest_summary": [
+    "{title}: Travel to {location_name} and confront the matter of {target}.",
+    "{title}: The trail leads to {location_name}, where {target} awaits.",
+    "{title}: Your path now points toward {location_name}. The key to the matter is {target}."
+  ],
+  "quest_offer": [
+    "A worried voice in the settlement brings you a task. {title}.",
+    "Rumor hardens into purpose: {title}.",
+    "You are approached with a plea wrapped in coin and fear. {title}."
+  ],
+  "combat_intro": [
+    "{enemy_name} blocks your path, its intent plain and immediate.",
+    "From the shadows comes {enemy_name}, ready for blood.",
+    "A sudden threat emerges: {enemy_name} stands against you."
+  ],
+  "victory_text": [
+    "{enemy_name} falls, and the danger passes for now.",
+    "With {enemy_name} defeated, the air grows still again.",
+    "{enemy_name} is overcome, leaving only silence and the spoils of the clash."
+  ],
+  "defeat_text": [
+    "Your strength fails, and the world dims around you.",
+    "The fight turns against you, and darkness closes in.",
+    "You fall before your foe, your journey halted in bitter defeat."
+  ],
+  "travel_text": [
+    "You leave {from_location} behind and make for {to_location}.",
+    "The road carries you from {from_location} to {to_location}.",
+    "You travel onward, departing {from_location} and arriving at {to_location}."
+  ]
+}
